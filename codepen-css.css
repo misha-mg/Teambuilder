@@ -1,0 +1,70 @@
+@import "https://cdn.tailwindcss.com";
+
+.logoText {
+    font-size: 32px;
+    background: linear-gradient(to right, #3ec788 0%, #00db25 100%);
+    -webkit-text-fill-color: white;
+    padding: 0.1em 0.6em;
+    border-radius: 25px 25px 0 0;
+}
+
+.headTitle {
+    font-size: 32px;
+    background: linear-gradient(to right, #3ec788 0%, #00db25 100%);
+    -webkit-text-fill-color: white;
+    border-bottom: 5px solid #21b021;
+}
+
+/* Scrollbar Styles */
+::-webkit-scrollbar {
+    width: 7px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgb(21, 161, 52);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgb(9, 107, 9);
+}
+
+/* Cart Animation */
+.cart-overlay {
+    transform: translateX(100%);
+    transition: transform 0.3s ease-in-out;
+}
+
+.cart-overlay.open {
+    transform: translateX(0);
+}
+
+/* Custom Colors for Tailwind */
+:root {
+    --color-primary: #15a134;
+    --color-secondary: #333;
+    --color-light-gray: #888;
+    --color-light-dim: #f5f5f5;
+    --color-light-dim1: #e5e5e5;
+    --color-highlight: #fff;
+    --color-dim: #15a134;
+    --color-love: #e74c3c;
+    --color-full-black: #000;
+}
+
+.bg-primary { background-color: var(--color-primary); }
+.text-primary { color: var(--color-primary); }
+.bg-secondary { background-color: var(--color-secondary); }
+.text-secondary { color: var(--color-secondary); }
+.text-lightGray { color: var(--color-light-gray); }
+.bg-lightDim { background-color: var(--color-light-dim); }
+.bg-lightDim1 { background-color: var(--color-light-dim1); }
+.ring-lightDim1 { --tw-ring-color: var(--color-light-dim1); }
+.text-highLight { color: var(--color-highlight); }
+.bg-highLight { background-color: var(--color-highlight); }
+.shadow-lightDim { --tw-shadow-color: var(--color-light-dim); }
+.text-love { color: var(--color-love); }
+.bg-fullBlack { background-color: var(--color-full-black); }

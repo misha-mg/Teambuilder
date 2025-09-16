@@ -1,10 +1,21 @@
+@keyframes marquee {
+    0% {
+        transform: translateX(0%);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
 .anim {
     position: absolute;
     will-change: transform;
-    animation: marquee 15s linear infinite ;
+    animation: marquee 60s linear infinite;
+    display: flex;
+    align-items: center;
+    min-width: 200%;
 }
 
 .anim:hover {
     animation-play-state: paused;
-    
 }

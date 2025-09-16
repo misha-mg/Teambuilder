@@ -138,18 +138,22 @@ const Show = ({ product, products }) => {
               <button
                 className=" flex justify-center items-center mb-4 
                 sm:mb-0 hover:scale-105 transition
-                text-xl px-8 py-2 ring-1 ring-primary w-full sm:w-auto "
+                text-xl px-8 py-2 ring-1 ring-primary w-full sm:w-auto"
                 onClick={() => onAdd(product, qty)}
               >
                 Add to Cart
               </button>
 
-              <div
-                className=" text-center hover:scale-105 transition shadow-md cursor-pointer
-                 bg-primary text-xl px-8 py-2  text-highLight ring-1 ring-primary"
+              <button
+                className="text-white flex justify-center items-center mb-4 sm:mb-0 
+                hover:scale-105 transition shadow-md
+                bg-primary text-xl px-8 py-2 text-highLight ring-1 ring-primary w-full sm:w-auto"
+                onClick={() => {
+                  onAdd(product, qty);
+                }}
               >
                 Buy Now
-              </div>
+              </button>
             </div>
           </section>
         </div>
